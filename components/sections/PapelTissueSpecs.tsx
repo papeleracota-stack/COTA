@@ -38,12 +38,17 @@ const PRODUCT_ICON: Record<string, (props: { className?: string }) => JSX.Elemen
 // usa en WhatCotaDoes.tsx — ninguna foto se repite entre secciones. Orden:
 // depósito → logística → conversión → producto → control de calidad.
 const GALLERY_PHOTOS = [
+  { src: "/photos/maquina-papelera-tissue-planta.jpg", alt: "Máquina papelera produciendo la hoja de papel Tissue en la planta de COTA" },
   { src: "/photos/galeria-bobinas-deposito-filas.jpeg", alt: "Filas de bobinas de papel Tissue en depósito de COTA" },
+  { src: "/photos/bobinas-jumbo-tissue-deposito.jpg", alt: "Bobinas jumbo de papel Tissue embaladas sobre pallets en depósito" },
   { src: "/photos/galeria-bobina-forklift.jpg", alt: "Operario trasladando bobina de papel con autoelevador en depósito" },
   { src: "/photos/soluciones-rebobinadora.png", alt: "Bobina de papel Tissue montada en rebobinadora, planta de COTA" },
+  { src: "/photos/linea-conversion-rollos-tissue.jpg", alt: "Operario junto a la línea de conversión con rollos largos de papel Tissue" },
   { src: "/photos/galeria-bobina-camion.jpg", alt: "Carga de bobinas de papel en camión para despacho" },
   { src: "/photos/galeria-toallas-plegadas.jpeg", alt: "Toallas de papel plegadas saliendo de la línea de conversión" },
   { src: "/photos/galeria-rollos-papel.jpeg", alt: "Rollos de papel Tissue terminados" },
+  { src: "/photos/rollos-toalla-papel-producto-terminado.jpg", alt: "Rollos de toalla de papel envueltos en film, producto terminado" },
+  { src: "/photos/toallas-intercaladas-servilletas-rollos.jpg", alt: "Cajas de toallas intercaladas y servilletas junto a rollos de papel" },
   { src: "/photos/galeria-producto-terminado-pallets.jpeg", alt: "Producto terminado de papel Tissue en pallets, depósito de COTA" },
   { src: "/photos/galeria-control-calidad.jpg", alt: "Control de calidad de papel Tissue en laboratorio de planta" },
 ];
